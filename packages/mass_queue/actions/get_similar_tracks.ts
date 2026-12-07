@@ -1,7 +1,7 @@
 import { Track } from "../types/media-items.js";
 import { baseMassQueueServiceWithResponseSchema, getCollectionItemsServiceData } from "../utils.js";
 
-export interface getSimilarTracksServiceResponse {response: Track[]};
+export interface getSimilarTracksServiceResponse {response: {tracks: Track[]}};
 
 export type getSimilarTracksServiceData = getCollectionItemsServiceData;
 
