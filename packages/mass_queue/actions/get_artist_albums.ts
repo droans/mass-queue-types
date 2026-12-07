@@ -9,7 +9,7 @@ export interface getArtistAlbumsServiceResponse {
   }
 }
 
-export interface getArtistTracksServiceSchema extends baseMassQueueServiceWithResponseSchema {
+export interface getArtistAlbumsServiceSchema extends baseMassQueueServiceWithResponseSchema {
   service: 'get_artist_albums';
   service_data: getArtistAlbumsServiceData;
 }

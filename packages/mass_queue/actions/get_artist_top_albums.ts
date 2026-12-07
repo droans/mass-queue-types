@@ -5,7 +5,7 @@ export type getArtistTopAlbumsServiceData = getCollectionItemsServiceData;
 
 export type getArtistTopAlbumsServiceResponse = getArtistAlbumsServiceResponse;
 
-export interface getArtistTracksServiceSchema extends baseMassQueueServiceWithResponseSchema {
+export interface getArtistTopAlbumsServiceSchema extends baseMassQueueServiceWithResponseSchema {
   service: 'get_artist_top_albums';
   service_data: getArtistTopAlbumsServiceData;
 }
