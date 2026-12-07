@@ -60,7 +60,7 @@ export interface PodcastEpisode extends MediaItem {
 
 type externalIds = [string, string][];
 
-interface MediaItemBase {
+export interface MediaItemBase {
   item_id: string;
   provider: string;
   name: string;
@@ -94,26 +94,26 @@ export type AlbumType =
   | "ep"
   | "unknown"
 
-interface MediaItemImage {
+export interface MediaItemImage {
   type: MediaImageType;
   path: string;
   provider: string;
   remotely_accessible: boolean;
 }
 
-interface MediaItemLinkType {
+export interface MediaItemLinkType {
   type: string;
   url: string;
 }
 
-interface MediaItemChapter {
+export interface MediaItemChapter {
   position: number;
   name: string;
   start: number;
   end: number | null;
 }
 
-interface MediaItemMetadata {
+export interface MediaItemMetadata {
   description: string | null;
   review: string | null;
   explicit: boolean | null;
