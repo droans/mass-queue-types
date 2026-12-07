@@ -5,7 +5,7 @@ export type getDynamicPlaylistServiceResponse = getPlaylistServiceResponse;
 
 export type getDynamicPlaylistServiceData = getCollectionServiceDataWithUser
 
-export interface getPlaylistServiceSchema extends baseMassQueueServiceWithResponseSchema {
-  service: 'get_dynamic_laylist';
+export interface getDynamicPlaylistServiceSchema extends baseMassQueueServiceWithResponseSchema {
+  service: 'get_dynamic_playlist';
   service_data: getDynamicPlaylistServiceData;
 }
