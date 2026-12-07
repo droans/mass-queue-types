@@ -58,36 +58,48 @@ All service schemas are available as ServiceData or FULL (entire service call) s
 ### Available service schemas
 
 All `mass_queue` services have schemas available:
+* `get_album`
+* `get_album_tracks`
+* `get_artist_albums`
+* `get_artist_top_albums`
+* `get_artist_top_tracks`
+* `get_artist_tracks`
+* `get_artist`
+* `get_dynamic_playlist`
+* `get_dynamic_playlist_tracks`
 * `get_group_volume`
+* `get_playlist`
+* `get_playlist_tracks`
+* `get_podcast`
+* `get_podcast_episodes`
 * `get_queue_items`
 * `get_recommendations`
+* `get_similar_artists`
+* `get_similar_tracks`
 * `move_queue_item_down`
 * `move_queue_item_next`
 * `move_queue_item_up`
 * `play_queue_item`
+* `remove_playlist_tracks`
 * `remove_queue_item`
 * `send_command`
 * `set_group_volume`
+* `skip`
 * `unfavorite_current_item`
 
 ## Response Schemas
-There are only a few services in Music Assistant Queue Actions which can return a service response. All of these are available.
+All services in Music Assistant Queue Actions which can return a service response have their schemas available.
 
 Like with Service Schemas, these are available as PARTIAL (response data only) or FULL (data inside the `response` key).
-
-### Available service response schemas:
-* `get_group_volume`
-* `get_queue_items`
-* `get_recommendations`
 
 ## Websocket Commands
 Music Assistant Queue Actions supports a handful of WebSocket commands which aren't available as service calls. All of them have their service and response schemas available.
 
 ### Available WebSocket schemas:
-* `mass_queue/download_and_encode_image`
-  * **NOTE**: No response schema is available since this only returns a string
-* `mass_queue/encode_images`
-* `mass_queue.get_info`
+* `mass_queue/get_image`
+* `mass_queue/get_info`
+* `mass_queue/get_queue_info`
+* `mass_queue/get_user_info`
 
 # FAQs
 
@@ -99,7 +111,7 @@ When someone funds development, there's often an implied belief that the card wi
 
 ## I have other questions or issues not addressed
 
-Check the [repository issues](https://github.com/droans/mass-queue-types/issues) to see if your question has already been asked. If not, feel free to [submit a new issue](https://github.com/droans/mass-queue-types/issues/new). 
+Check the [repository issues](https://github.com/droans/mass-queue-types/issues) to see if your question has already been asked. If not, feel free to [submit a new issue](https://github.com/droans/mass-queue-types/issues/new).
 
 # Contributing
 
