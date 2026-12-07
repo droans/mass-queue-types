@@ -32,6 +32,7 @@ export interface getRecommendationsServiceResponse {
 
 export interface getRecommendationsServiceData {
   entity: string;
+  providers?: string[];
   username?: string;
 }
 
