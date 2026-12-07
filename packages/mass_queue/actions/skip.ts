@@ -6,7 +6,7 @@ export interface skipServiceData {
   username?: string;
 }
 
-export interface unfavoriteCurrentItemServiceSchema
+export interface skipServiceSchema
   extends baseMassQueueServiceSchema {
   service: "skip";
   service_data: skipServiceData;
