@@ -1,7 +1,7 @@
 import { Artist } from "../types/media-items.js";
 import { baseMassQueueServiceWithResponseSchema, getCollectionItemsServiceData } from "../utils.js";
 
-export interface getSimilarArtistsServiceResponse {response: Artist[]};
+export interface getSimilarArtistsServiceResponse {response: {artists: Artist[]}};
 
 export type getSimilarArtistsServiceData = getCollectionItemsServiceData;
 
