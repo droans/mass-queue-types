@@ -21,7 +21,7 @@ export interface Track {
   media_content_id: string;
   media_image: string;
   local_image_encoded?: string;
-  favorite: boolean;
+  favorite?: boolean | null;
   duration?: number;
 }
 

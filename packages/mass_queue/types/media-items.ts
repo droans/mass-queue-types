@@ -4,7 +4,7 @@ import { ProviderMapping } from "./provider-mapping.js";
 export interface MediaItem extends MediaItemBase {
   provider_mappings: ProviderMapping[],
   metadata: MediaItemMetadata;
-  favorite: boolean;
+  favorite?: boolean | null;
   position: number | null;
 }
 

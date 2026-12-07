@@ -12,7 +12,7 @@ export interface queueItem {
   show_action_buttons: boolean;
   show_artist_name: boolean;
   show_move_up_next: boolean;
-  favorite: boolean;
+  favorite?: boolean | null;
 }
 
 export type queueItems = queueItem[];
