@@ -8,16 +8,16 @@ export interface MediaItem extends MediaItemBase {
   position: number | null;
 }
 
-export interface Artist extends Omit<MediaItem, 'media_type'> {
+export interface Artist extends MediaItem {
   media_type: 'artist';
 }
-export interface Album extends Omit<MediaItem, 'media_type'> {
+export interface Album extends MediaItem {
   media_type: 'album';
   year: number | null;
   album_type: AlbumType;
   artists: Artist[];
 }
-export interface Track extends Omit<MediaItem, 'media_type'> {
+export interface Track extends MediaItem {
   media_type: 'track';
   duration: number | undefined;
   artists: Artist[];
@@ -26,17 +26,17 @@ export interface Track extends Omit<MediaItem, 'media_type'> {
   track_number: number;
   image?: MediaItemImage | null;
 }
-export interface Playlist extends Omit<MediaItem, 'media_type'> {
+export interface Playlist extends MediaItem {
   media_type: 'playlist';
   owner: string;
   is_editable: boolean;
 }
 
-export interface Radio extends Omit<MediaItem, 'media_type'> {
+export interface Radio extends MediaItem {
   media_type: 'radio';
   duration: number | null;
 }
-export interface Audiobook extends Omit<MediaItem, 'media_type'> {
+export interface Audiobook extends MediaItem {
   media_type: 'audiobook';
   publisher: string;
   authors: string[];
@@ -45,12 +45,12 @@ export interface Audiobook extends Omit<MediaItem, 'media_type'> {
   fully_played: boolean | null;
   resume_position_ms: number | null;
 }
-export interface Podcast extends Omit<MediaItem, 'media_type'> {
+export interface Podcast extends MediaItem {
   media_type: 'podcast';
   publisher: string;
   total_episodes: number | null;
 }
-export interface PodcastEpisode extends Omit<MediaItem, 'media_type'> {
+export interface PodcastEpisode extends MediaItem {
   media_type: 'podcast_episode';
   fully_played: boolean | null;
   resume_position_ms: number | null;
