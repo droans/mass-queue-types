@@ -1,0 +1,12 @@
+import { baseMassQueueServiceWithResponseSchema, getCollectionServiceDataWithUser } from "../utils.js";
+import { getPlaylistTracksServiceResponse } from "./get_playlist_tracks.js";
+
+
+export type getDynamicPlaylistTracksServiceResponse = getPlaylistTracksServiceResponse;
+
+export type getDynamicPlaylistTracksServiceData = getCollectionServiceDataWithUser;
+
+export interface getPlaylistTracksServiceSchema extends baseMassQueueServiceWithResponseSchema {
+  service: 'get_dynamic_playlist_tracks';
+  service_data: getDynamicPlaylistTracksServiceData;
+}
