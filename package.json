@@ -3,8 +3,7 @@
   "description": "Custom Types and Interfaces for Music Assistant Queue Actions",
   "repository": "https://github.com/droans/mass-queue-types",
   "author": "Michael Carroll",
-  "version": "1.2.0",
-  "module": "mass-queue-types.js",
+  "version": "1.2.1",
   "keywords": [
     "home-assistant",
     "homeassistant",
