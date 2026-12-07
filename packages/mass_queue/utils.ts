@@ -38,6 +38,6 @@ export interface getCollectionItemsServiceData {
   config_entry_id: string;
 }
 
-export interface getCollectionServiceDataWithUser {
+export interface getCollectionServiceDataWithUser extends getCollectionItemsServiceData {
   username?: string;
 }
