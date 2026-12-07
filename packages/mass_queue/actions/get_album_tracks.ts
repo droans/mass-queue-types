@@ -1,8 +1,8 @@
-import { baseMassQueueServiceWithResponseSchema, getCollectionItemsServiceData, getTracksServiceResponse } from "../utils.js";
+import { baseMassQueueServiceWithResponseSchema, getCollectionServiceDataWithUser, getTracksServiceResponse } from "../utils.js";
 
 export type getAlbumTracksServiceResponse = getTracksServiceResponse;
 
-export type getAlbumTracksServiceData = getCollectionItemsServiceData
+export type getAlbumTracksServiceData = getCollectionServiceDataWithUser
 
 export interface getAlbumTracksServiceSchema extends baseMassQueueServiceWithResponseSchema {
   service: 'get_album_tracks';

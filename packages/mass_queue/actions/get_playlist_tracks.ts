@@ -1,4 +1,4 @@
-import { baseMassQueueServiceWithResponseSchema, getCollectionItemsServiceData, Track } from "../utils.js";
+import { baseMassQueueServiceWithResponseSchema, getCollectionServiceDataWithUser, Track } from "../utils.js";
 
 
 export interface PlaylistTrack extends Track {
@@ -8,10 +8,10 @@ export interface PlaylistTrack extends Track {
 export interface getPlaylistTracksServiceResponse {
   response: {
     tracks: PlaylistTrack[];
-  }  
+  }
 }
 
-export type getPlaylistTracksServiceData = getCollectionItemsServiceData;
+export type getPlaylistTracksServiceData = getCollectionServiceDataWithUser;
 
 export interface getPlaylistTracksServiceSchema extends baseMassQueueServiceWithResponseSchema {
   service: 'get_playlist_tracks';

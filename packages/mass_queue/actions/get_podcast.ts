@@ -1,9 +1,9 @@
 import { Podcast } from "../types/media-items.js";
-import { baseMassQueueServiceWithResponseSchema, getCollectionDataServiceData } from "../utils.js";
+import { baseMassQueueServiceWithResponseSchema, getCollectionServiceDataWithUser } from "../utils.js";
 
 export interface getPodcastServiceResponse {response: Podcast};
 
-export type getPodcastServiceData = getCollectionDataServiceData
+export type getPodcastServiceData = getCollectionServiceDataWithUser
 
 export interface getPodcastServiceSchema extends baseMassQueueServiceWithResponseSchema {
   service: 'get_podcast';

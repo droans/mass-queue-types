@@ -12,6 +12,7 @@ export interface baseMassQueueServiceWithResponseSchema
 export interface queueItemServiceData {
   entity: string;
   queue_item_id: string;
+  username?: string;
 }
 export interface Track {
   media_title: string;
@@ -32,11 +33,11 @@ export interface getTracksServiceResponse {
   };
 }
 
-export interface getCollectionDataServiceData {
+export interface getCollectionItemsServiceData {
   uri: string;
   config_entry_id: string;
 }
 
-export interface getCollectionItemsServiceData extends getCollectionDataServiceData {
-  page?: number;
+export interface getCollectionServiceDataWithUser {
+  username?: string;
 }

@@ -1,9 +1,9 @@
 import { Playlist } from "../types/media-items.js";
-import { baseMassQueueServiceWithResponseSchema, getCollectionDataServiceData } from "../utils.js";
+import { baseMassQueueServiceWithResponseSchema, getCollectionServiceDataWithUser } from "../utils.js";
 
 export interface getPlaylistServiceResponse {response: Playlist};
 
-export type getPlaylistServiceData = getCollectionDataServiceData
+export type getPlaylistServiceData = getCollectionServiceDataWithUser
 
 export interface getPlaylistServiceSchema extends baseMassQueueServiceWithResponseSchema {
   service: 'get_playlist';

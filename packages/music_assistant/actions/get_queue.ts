@@ -22,6 +22,7 @@ export interface getQueueServiceResponse {
 
 export interface getQueueServiceData {
   entity_id: string;
+  username?: number;
 }
 
 export interface getQueueServiceSchema
