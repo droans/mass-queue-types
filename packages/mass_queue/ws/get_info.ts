@@ -1,3 +1,5 @@
+import { PlayerFeature } from "../types/enums.js";
+
 export interface getInfoWSServiceSchema {
   type: "mass_queue/get_info";
   entity_id: string;
@@ -14,7 +16,7 @@ export interface getInfoWSResponseSchema {
     music_assistant: string;
     mass_queue: string;
   };
-  features: string[];
+  features: PlayerFeature[];
   manufacturer: string;
   model: string;
   name: string;
