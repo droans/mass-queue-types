@@ -31,4 +31,14 @@ export interface getInfoWSResponseSchema {
   };
   synced_to: string | null;
   type: PlayerType;
+  control_entities: {
+    favorite: string | null;
+    crossfade: string | null;
+    autoplay: string | null;
+    bass: string | null;
+    treble: string | null;
+    loudness: string | null;
+    night_mode: string | null;
+    speech_enhancement: string | null;
+  }
 }
