@@ -8,7 +8,6 @@ export interface queueItem {
   playing: boolean;
   queue_item_id: string;
   media_image: string;
-  local_image_encoded?: string;
   show_action_buttons: boolean;
   show_artist_name: boolean;
   show_move_up_next: boolean;
