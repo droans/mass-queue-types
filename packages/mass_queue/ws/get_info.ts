@@ -1,11 +1,12 @@
 import { PlayerFeature, PlayerType } from "../types/enums.js";
+import { baseWSResponseSchema, WSResponseSchemaFailure } from "../types/ws.js";
 
 export interface getInfoWSServiceSchema {
   type: "mass_queue/get_info";
   entity_id: string;
 }
 
-export interface getInfoWSResponseSchema {
+export interface getInfoSuccessWSResponseSchema extends baseWSResponseSchema {
   available: boolean;
   can_group_with: string[];
   connection: {
@@ -42,3 +43,5 @@ export interface getInfoWSResponseSchema {
     speech_enhancement: string | null;
   }
 }
+
+export type getInfoWSResponseSchema = getInfoSuccessWSResponseSchema | WSResponseSchemaFailure;

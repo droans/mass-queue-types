@@ -1,3 +1,5 @@
+import { baseWSResponseSchema, WSResponseSchemaFailure } from "../types/ws.js";
+
 export interface getUserInfoWSServiceSchema {
     type: "mass_queue/get_user_info";
     entity_id: string;
@@ -5,7 +7,7 @@ export interface getUserInfoWSServiceSchema {
 }
 
 
-export interface getUserInfoWSResponseSchema {
+export interface getUserInfoSuccessWSResponseSchema extends baseWSResponseSchema {
     user_id: string;
     username: string;
     role: string;
@@ -18,3 +20,5 @@ export interface getUserInfoWSResponseSchema {
     player_filter: string[];
     allow_explicit: boolean;
 }
+
+export type getUserInfoWSResponseSchema = getUserInfoSuccessWSResponseSchema | WSResponseSchemaFailure;

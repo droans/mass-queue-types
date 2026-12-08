@@ -1,3 +1,5 @@
+import { WSResponseSchemaFailure } from "../types/ws.js";
+
 export interface getImageWSServiceSchema {
   type: "mass_queue/get_image";
   config_entry_id?: string;
@@ -5,15 +7,10 @@ export interface getImageWSServiceSchema {
   media_uri: string;
   force_download?: boolean;
 }
-export interface getImageWSSuccessfulServiceResponse {
+export interface getImageSuccessWSServiceResponse {
   status: true;
   image: string;
 }
 
-export interface getImageWSFailureServiceResponse {
-  status: false;
-  message: string;
-}
-
 export type getImageWSServiceResponse =
-  getImageWSFailureServiceResponse | getImageWSSuccessfulServiceResponse;
+  getImageSuccessWSServiceResponse | WSResponseSchemaFailure;

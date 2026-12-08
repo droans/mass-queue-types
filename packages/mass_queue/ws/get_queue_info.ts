@@ -1,8 +1,10 @@
+import { baseWSResponseSchema, WSResponseSchemaFailure } from "../types/ws.js";
+
 export interface getQueueInfoWSServiceSchema {
   type: "mass_queue/get_queue_info";
   entity_id: string;
 }
-export interface getQueueInfoWSServiceResponseSchema {
+export interface getQueueInfoSuccessWSServiceResponseSchema extends baseWSResponseSchema {
   autoplay_enabled: boolean;
   crossfade_enabled: boolean;
   display_name: string;
@@ -12,3 +14,5 @@ export interface getQueueInfoWSServiceResponseSchema {
   smart_fades_active: boolean;
   smart_shuffle_active: boolean;
 }
+
+export type getQueueInfoWSServiceResponseSchema = getQueueInfoSuccessWSServiceResponseSchema | WSResponseSchemaFailure;
