@@ -16,4 +16,5 @@ export interface getUserInfoWSResponseSchema {
     preferences: Record<string, unknown>;
     provider_filter: string[];
     player_filter: string[];
+    allow_explicit: boolean;
 }
