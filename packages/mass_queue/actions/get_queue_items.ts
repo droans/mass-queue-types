@@ -5,12 +5,8 @@ export interface queueItem {
   media_album_name: string;
   media_artist: string;
   media_content_id: string;
-  playing: boolean;
   queue_item_id: string;
   media_image: string;
-  show_action_buttons: boolean;
-  show_artist_name: boolean;
-  show_move_up_next: boolean;
   favorite?: boolean | null;
 }
 
