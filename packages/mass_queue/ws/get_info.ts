@@ -1,4 +1,4 @@
-import { PlayerFeature } from "../types/enums.js";
+import { PlayerFeature, PlayerType } from "../types/enums.js";
 
 export interface getInfoWSServiceSchema {
   type: "mass_queue/get_info";
@@ -17,12 +17,12 @@ export interface getInfoWSResponseSchema {
     mass_queue: string;
   };
   features: PlayerFeature[];
-  manufacturer: string;
-  model: string;
+  manufacturer: string | null;
+  model: string | null;
   name: string;
   player_id: string;
   provider: string;
-  queue_id: string;
+  queue_id: string | null;
   server: {
     connection: {
       url: string;
@@ -30,5 +30,5 @@ export interface getInfoWSResponseSchema {
     };
   };
   synced_to: string | null;
-  type: string;
+  type: PlayerType;
 }

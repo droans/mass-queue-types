@@ -17,3 +17,17 @@ export enum PlayerFeature {
     PLAY_MEDIA = "play_media",
     UNKNOWN = "unknown",
 }
+
+export enum PlayerType {
+    PLAYER = "player",
+    MULTI_CHANNEL = "multi_channel",
+    STEREO_PAIR = "stereo_pair",
+    GROUP = "group",
+    PROTOCOL = "protocol",
+    DISPLAY = "display",
+    VISUALIZER = "visualizer",
+    LIGHT = "light",
+    SOURCE = "source",
+    CONTROLLER = "controller",
+    UNKNOWN = "unknown",
+}
