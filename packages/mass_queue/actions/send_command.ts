@@ -12,4 +12,5 @@ export interface sendCommandServiceData {
 export interface sendCommandServiceSchema extends baseMassQueueServiceSchema {
   service: "send_command";
   service_data: sendCommandServiceData;
+  return_response?: boolean
 }
