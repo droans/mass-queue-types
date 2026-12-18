@@ -40,7 +40,7 @@ export interface getCollectionItemsServiceData {
   config_entry_id: string;
 }
 export interface getCollectionItemsServiceDataWithImageSize extends getCollectionItemsServiceData {
-  image_size: ImageSize;
+  image_size?: ImageSize;
 }
 
 export interface getCollectionServiceDataWithUser extends getCollectionItemsServiceData {
