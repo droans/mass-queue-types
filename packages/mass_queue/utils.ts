@@ -1,3 +1,5 @@
+import { ImageSize } from "./types/enums.js";
+
 export interface baseMassQueueServiceSchema {
   type: "call_service";
   domain: "mass_queue";
@@ -37,7 +39,14 @@ export interface getCollectionItemsServiceData {
   uri: string;
   config_entry_id: string;
 }
+export interface getCollectionItemsServiceDataWithImageSize extends getCollectionItemsServiceData {
+  image_size: ImageSize;
+}
 
 export interface getCollectionServiceDataWithUser extends getCollectionItemsServiceData {
+  username?: string;
+}
+
+export interface getCollectionServiceDataWithUserAndImageSize extends getCollectionItemsServiceDataWithImageSize {
   username?: string;
 }

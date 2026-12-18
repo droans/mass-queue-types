@@ -6,6 +6,7 @@ export interface getImageWSServiceSchema {
   entity_id?: string;
   media_uri: string;
   force_download?: boolean;
+  image_size?: 0 | 80 | 160 | 256 | 512 | 1024;
 }
 export interface getImageSuccessWSServiceResponse {
   status: true;

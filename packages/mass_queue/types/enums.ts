@@ -31,3 +31,5 @@ export enum PlayerType {
     CONTROLLER = "controller",
     UNKNOWN = "unknown",
 }
+
+export type ImageSize = `default` | `80px` | `160px` | `256px` | `512px` | `1024px`;

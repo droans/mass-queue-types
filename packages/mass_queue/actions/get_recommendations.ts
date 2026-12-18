@@ -1,3 +1,4 @@
+import { ImageSize } from "../types/enums.js";
 import { baseMassQueueServiceWithResponseSchema } from "../utils.js";
 
 export interface recommendationItem {
@@ -34,6 +35,7 @@ export interface getRecommendationsServiceData {
   entity: string;
   providers?: string[];
   username?: string;
+  image_size?: ImageSize;
 }
 
 export interface getRecommendationsServiceSchema

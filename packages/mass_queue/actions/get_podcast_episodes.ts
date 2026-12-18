@@ -1,4 +1,4 @@
-import { baseMassQueueServiceWithResponseSchema, getCollectionServiceDataWithUser, Track } from "../utils.js";
+import { baseMassQueueServiceWithResponseSchema, getCollectionServiceDataWithUserAndImageSize, Track } from "../utils.js";
 
 export interface getPodcastEpisodesServiceRespnse {
   response: {
@@ -6,7 +6,7 @@ export interface getPodcastEpisodesServiceRespnse {
   }
 };
 
-export type getPodcastEpisodeServiceData = getCollectionServiceDataWithUser;
+export type getPodcastEpisodeServiceData = getCollectionServiceDataWithUserAndImageSize;
 
 export interface getPodcastEpisodeServiceSchema extends baseMassQueueServiceWithResponseSchema {
   service: 'get_podcast_episodes';

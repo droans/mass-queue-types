@@ -1,3 +1,4 @@
+import { ImageSize } from "../types/enums.js";
 import { baseMassQueueServiceWithResponseSchema } from "../utils.js";
 
 export interface queueItem {
@@ -24,6 +25,7 @@ export interface getQueueItemsServiceData {
   limit_after?: number;
   limit?: number;
   offset?: number;
+  image_size?: ImageSize;
 }
 
 export interface getQueueItemsServiceSchema
