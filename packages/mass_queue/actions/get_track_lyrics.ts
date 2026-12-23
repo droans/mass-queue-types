@@ -1,10 +1,6 @@
-import { baseMassQueueServiceWithResponseSchema, getCollectionServiceDataWithUser, Track } from "../utils.js";
+import { baseMassQueueServiceWithResponseSchema, getCollectionServiceDataWithUser } from "../utils.js";
 
 export type LyricType = `default` | `lrc_lyrics` | `all`;
-
-export interface PlaylistTrack extends Track {
-  position: number;
-}
 
 export interface getTrackLyricsServiceResponse {
   response: {
