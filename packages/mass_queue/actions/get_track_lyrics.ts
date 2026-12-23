@@ -14,7 +14,7 @@ export interface getTrackLyricsServiceData extends getCollectionServiceDataWithU
     lyrics_type: LyricType;
 }
 
-export interface getPlaylistTracksServiceSchema extends baseMassQueueServiceWithResponseSchema {
+export interface getTrackLyricsServiceSchema extends baseMassQueueServiceWithResponseSchema {
   service: 'get_track_lyrics';
   service_data: getTrackLyricsServiceData;
 }
